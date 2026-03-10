@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Profile Edit Page">
+  <meta name="author" content="Arshdip Siingh">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Employee Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Edit Employee Profile</h1>
+</header>
+
+<section>
+  <form>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone:</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+
+    <label for="department">Department:</label>
+    <input type="text" id="department" name="department" required>
+
+    <label for="job">Job Title:</label>
+    <input type="text" id="job" name="job" required>
+
+    <div class="actions">
+      <button type="submit">Save</button>
+      <a href="index.html" class="cancel-btn">Cancel</a>
+    </div>
+  </form>
+</section>
+<script>
+  const form = document.querySelector("form");
+
+  form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const department = document.getElementById("department").value;
+    const job = document.getElementById("job").value;
+
+    localStorage.setItem("employeeName", name);
+    localStorage.setItem("employeeEmail", email);
+    localStorage.setItem("employeePhone", phone);
+    localStorage.setItem("employeeDepartment", department);
+    localStorage.setItem("employeeJob", job);
+
+    alert("Saved! Now going back to profile.");
+
+    window.location.href = "index.html";
+  });
+</script>
+
+</body>
+</html>

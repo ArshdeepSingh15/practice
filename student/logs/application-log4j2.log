@@ -1,0 +1,23 @@
+2025-10-08 13:57:41 [background-preinit] INFO  : HV000001: Hibernate Validator 8.0.3.Final
+2025-10-08 13:57:41 [main] INFO  : Starting StudentApplication using Java 17.0.12 with PID 14164 (C:\Users\Arshdeep.Singh\OneDrive - Admiral India\Desktop\job ready\student\target\classes started by Arshdeep.Singh in C:\Users\Arshdeep.Singh\OneDrive - Admiral India\Desktop\job ready\student)
+2025-10-08 13:57:41 [main] INFO  : No active profile set, falling back to 1 default profile: "default"
+2025-10-08 13:57:42 [main] INFO  : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-10-08 13:57:42 [main] INFO  : Finished Spring Data repository scanning in 76 ms. Found 1 JPA repository interface.
+2025-10-08 13:57:42 [main] WARN  : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.support.BeanDefinitionOverrideException: Invalid bean definition with name 'hikariPoolDataSourceMetadataProvider' defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]: Cannot register bean definition [Root bean: class=null; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=org.springframework.boot.jdbc.autoconfigure.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] for bean 'hikariPoolDataSourceMetadataProvider' since there is already [Root bean: class=null; scope=; abstract=false; lazyInit=null; autowireMode=3; dependencyCheck=0; autowireCandidate=true; primary=false; fallback=false; factoryBeanName=org.springframework.boot.autoconfigure.jdbc.metadata.DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration; factoryMethodName=hikariPoolDataSourceMetadataProvider; initMethodNames=null; destroyMethodNames=[(inferred)]; defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class]] bound.
+2025-10-08 13:57:42 [main] INFO  : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-10-08 13:57:42 [main] ERROR : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The bean 'hikariPoolDataSourceMetadataProvider', defined in class path resource [org/springframework/boot/jdbc/autoconfigure/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class], could not be registered. A bean with that name has already been defined in class path resource [org/springframework/boot/autoconfigure/jdbc/metadata/DataSourcePoolMetadataProvidersConfiguration$HikariPoolDataSourceMetadataProviderConfiguration.class] and overriding is disabled.
+
+Action:
+
+Consider renaming one of the beans or enabling overriding by setting spring.main.allow-bean-definition-overriding=true
+
